@@ -365,7 +365,7 @@ function describe(r,compact){
 async function load(manual){
   try{
     let d=null;
-    for(const u of [RAW+"?t="+Date.now(),"data.json?t="+Date.now()]){
+    for(const u of ["data.json?t="+Date.now(),RAW+"?t="+Date.now()]){
       try{const res=await fetch(u,{cache:"no-store"});if(res.ok){d=await res.json();break}}catch(_){}
     }
     if(!d)throw new Error("fetch");
