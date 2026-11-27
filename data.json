@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-04T11:10:29Z",
- "statusNote": "Projeções conferidas até 07:59 (horário do leste dos EUA). Disputas sem projeção mostram a previsão do Decision Desk HQ de antes da apuração.",
+ "updated": "2026-11-27T18:11:11Z",
+ "statusNote": "Projeções conferidas até 13:10 (horário do leste dos EUA). Disputas sem projeção mostram a previsão do Decision Desk HQ de antes da apuração.",
  "senateHoldover": {
   "D": 34,
   "R": 31
@@ -70,8 +70,11 @@
   "AK": {
    "party": "D",
    "chance": "61%",
-   "called": false,
-   "holder": "R"
+   "called": true,
+   "holder": "R",
+   "winner": "Mary Peltola",
+   "winnerParty": "D",
+   "calledBy": "AP"
   },
   "AR": {
    "party": "R",
@@ -238,8 +241,11 @@
   "MS": {
    "party": "R",
    "chance": "90%",
-   "called": false,
-   "holder": "R"
+   "called": true,
+   "holder": "R",
+   "winner": "Scott Colom",
+   "winnerParty": "D",
+   "calledBy": "AP"
   },
   "MT": {
    "party": "R",
@@ -381,8 +387,11 @@
   "AK": {
    "party": "D",
    "chance": "71%",
-   "called": false,
-   "holder": "R"
+   "called": true,
+   "holder": "R",
+   "winner": "Jonathan Kreiss-Tomkins",
+   "winnerParty": "D",
+   "calledBy": "AP"
   },
   "AZ": {
    "party": "D",
@@ -504,8 +513,11 @@
   "KS": {
    "party": "R",
    "chance": "61%",
-   "called": false,
-   "holder": "D"
+   "called": true,
+   "holder": "D",
+   "winner": "Cindy Holscher",
+   "winnerParty": "D",
+   "calledBy": "AP"
   },
   "ME": {
    "party": "D",
@@ -714,5 +726,5 @@
   "D": 6,
   "R": 8
  },
- "checked": "2026-11-04T13:00:26Z"
+ "checked": "2026-11-27T18:11:11Z"
 }
